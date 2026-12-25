@@ -61,7 +61,7 @@ Optional AI summarization
 Discord webhook alert
 ```
 
-The system is designed to run on a schedule, usually through GitHub Actions. Hash files are used as lightweight state so the system can detect changes between runs.
+The system runs every hour through GitHub Actions. Hash files committed to the repository act as lightweight state, so it can detect changes between runs.
 
 ## Why this matters
 
@@ -72,8 +72,6 @@ The AI ecosystem changes too fast for manual tracking:
 - arXiv papers reveal research direction before productization
 - pricing-page changes signal commercial strategy shifts
 - Discord alerts turn passive browsing into an active intelligence feed
-
-Most candidates show toy chatbots. This project shows a personal operating system for tracking the frontier AI landscape with automation, summarization, and alerting.
 
 ## Tech stack
 
@@ -140,8 +138,6 @@ Check it out: https://www.anthropic.com/pricing
 
 The current implementation is intentionally lightweight. To harden it further:
 
-- add a GitHub Actions workflow file with hourly cron and manual dispatch
-- store hash/state files using GitHub Actions cache or committed state artifacts
 - add retry/backoff for GitHub, arXiv, Hugging Face, and pricing-page requests
 - add structured JSON logs
 - add duplicate suppression across multiple alert types
@@ -152,20 +148,6 @@ The current implementation is intentionally lightweight. To harden it further:
 - add dashboard for historical lab/research/pricing changes
 - add keyword groups by theme: agents, inference, evals, video, theorem proving, robotics, pricing
 - add tests for XML parsing, hash comparison, summarization fallback, and webhook formatting
-
-## Resume positioning
-
-This project supports the following claims:
-
-- AI ecosystem intelligence automation
-- frontier-lab monitoring
-- GitHub API automation
-- arXiv research tracking
-- scheduled ops via GitHub Actions
-- AI summarization using Hugging Face inference
-- stateful delta detection
-- Discord/webhook alerting
-- practical automation beyond generic chatbot demos
 
 ## Repository status
 
